@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\applications\\services\\autenticacaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:applications\\services\\autenticacaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\applications\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:applications\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\contexts\\workshopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:contexts\\workshopdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\dtos\\usuariodto\\lerusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:dtos\\usuariodto\\lerusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\dtos\\usuariodto\\criarusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:dtos\\usuariodto\\criarusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\workshopdev.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:workshopdev.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:41:17.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "Applications\\Services\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "Applications\\Services\\UsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:36:47.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAMwDkAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:35:26.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CriarUsuarioDto.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\UsuarioDto\\CriarUsuarioDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\UsuarioDto\\CriarUsuarioDto.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\UsuarioDto\\CriarUsuarioDto.cs",
+              "RelativeToolTip": "DTOs\\UsuarioDto\\CriarUsuarioDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:29:58.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeToolTip": "Interfaces\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:28:43.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AutenticacaoService.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\AutenticacaoService.cs",
+              "RelativeDocumentMoniker": "Applications\\Services\\AutenticacaoService.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\AutenticacaoService.cs",
+              "RelativeToolTip": "Applications\\Services\\AutenticacaoService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwB4AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:24:50.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAawGMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:23:07.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LerUsuarioDto.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\UsuarioDto\\LerUsuarioDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\UsuarioDto\\LerUsuarioDto.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\UsuarioDto\\LerUsuarioDto.cs",
+              "RelativeToolTip": "DTOs\\UsuarioDto\\LerUsuarioDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:21:30.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WorkshopDev",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\WorkshopDev.csproj",
+              "RelativeDocumentMoniker": "WorkshopDev.csproj",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\WorkshopDev.csproj",
+              "RelativeToolTip": "WorkshopDev.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-12T13:20:28.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WorkshopDBContext.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Contexts\\WorkshopDBContext.cs",
+              "RelativeDocumentMoniker": "Contexts\\WorkshopDBContext.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Contexts\\WorkshopDBContext.cs",
+              "RelativeToolTip": "Contexts\\WorkshopDBContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAArwBkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:17:10.947Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 369,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

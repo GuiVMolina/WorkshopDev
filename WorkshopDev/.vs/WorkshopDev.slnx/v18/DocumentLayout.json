@@ -1,0 +1,306 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\dtos\\eventodto\\criareventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:dtos\\eventodto\\criareventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\dtos\\eventodto\\lereventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:dtos\\eventodto\\lereventodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\dtos\\inscricaodto\\lerinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:dtos\\inscricaodto\\lerinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\dtos\\inscricaodto\\criarinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:dtos\\inscricaodto\\criarinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\dtos\\usuariodto\\lerusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:dtos\\usuariodto\\lerusuariodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\controllers\\inscricaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:controllers\\inscricaocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\controllers\\eventocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:controllers\\eventocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\applications\\services\\inscricaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:applications\\services\\inscricaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\applications\\services\\eventoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:applications\\services\\eventoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\repositories\\inscricaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:repositories\\inscricaorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\repositories\\eventorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:repositories\\eventorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\interfaces\\iinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:interfaces\\iinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\interfaces\\ieventorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:interfaces\\ieventorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\applications\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:applications\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:interfaces\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LerEventoDto.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\EventoDto\\LerEventoDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\EventoDto\\LerEventoDto.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\EventoDto\\LerEventoDto.cs",
+              "RelativeToolTip": "DTOs\\EventoDto\\LerEventoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:57:31.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LerInscricaoDto.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\InscricaoDto\\LerInscricaoDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\InscricaoDto\\LerInscricaoDto.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\InscricaoDto\\LerInscricaoDto.cs",
+              "RelativeToolTip": "DTOs\\InscricaoDto\\LerInscricaoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:58:00.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CriarInscricaoDto.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\InscricaoDto\\CriarInscricaoDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\InscricaoDto\\CriarInscricaoDto.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\InscricaoDto\\CriarInscricaoDto.cs",
+              "RelativeToolTip": "DTOs\\InscricaoDto\\CriarInscricaoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:57:54.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CriarEventoDto.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\EventoDto\\CriarEventoDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\EventoDto\\CriarEventoDto.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\EventoDto\\CriarEventoDto.cs",
+              "RelativeToolTip": "DTOs\\EventoDto\\CriarEventoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:57:21.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LerUsuarioDto.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\UsuarioDto\\LerUsuarioDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\UsuarioDto\\LerUsuarioDto.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\UsuarioDto\\LerUsuarioDto.cs",
+              "RelativeToolTip": "DTOs\\UsuarioDto\\LerUsuarioDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:44:52.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InscricaoController.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Controllers\\InscricaoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InscricaoController.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Controllers\\InscricaoController.cs",
+              "RelativeToolTip": "Controllers\\InscricaoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T14:00:08.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EventoController.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Controllers\\EventoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EventoController.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Controllers\\EventoController.cs",
+              "RelativeToolTip": "Controllers\\EventoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:59:55.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "InscricaoService.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\InscricaoService.cs",
+              "RelativeDocumentMoniker": "Applications\\Services\\InscricaoService.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\InscricaoService.cs",
+              "RelativeToolTip": "Applications\\Services\\InscricaoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:59:35.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EventoService.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\EventoService.cs",
+              "RelativeDocumentMoniker": "Applications\\Services\\EventoService.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\EventoService.cs",
+              "RelativeToolTip": "Applications\\Services\\EventoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:59:29.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "InscricaoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Repositories\\InscricaoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\InscricaoRepository.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Repositories\\InscricaoRepository.cs",
+              "RelativeToolTip": "Repositories\\InscricaoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:58:32.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EventoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Repositories\\EventoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\EventoRepository.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Repositories\\EventoRepository.cs",
+              "RelativeToolTip": "Repositories\\EventoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:58:24.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IInscricaoDto.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Interfaces\\IInscricaoDto.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IInscricaoDto.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Interfaces\\IInscricaoDto.cs",
+              "RelativeToolTip": "Interfaces\\IInscricaoDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:58:11.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IEventoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Interfaces\\IEventoRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IEventoRepository.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Interfaces\\IEventoRepository.cs",
+              "RelativeToolTip": "Interfaces\\IEventoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:57:42.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "Applications\\Services\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "Applications\\Services\\UsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:45:54.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Interfaces\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Interfaces\\IUsuarioRepository.cs",
+              "RelativeToolTip": "Interfaces\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:44:47.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T13:44:44.411Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 369,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

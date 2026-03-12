@@ -1,0 +1,55 @@
+CREATE DATABASE WorkshopDB
+GO
+
+USE WorkshopDB
+GO
+
+CREATE TABLE Usuario (
+	UsuarioID			INT PRIMARY KEY IDENTITY,
+	Nome				VARCHAR(100) NOT NULL,
+	Email				VARCHAR(100) UNIQUE NOT NULL,
+	Senha				VARBINARY(32) NOT NULL,
+	TipoUsuario			VARCHAR(50) NOT NULL,
+	StatusUsuario		BIT DEFAULT 1 NOT NULL
+)
+GO
+
+CREATE TABLE Evento (
+	EventoID			INT PRIMARY KEY IDENTITY,
+	Nome				VARCHAR(100) NOT NULL,
+	DataEvento			DATETIME NOT NULL,
+	LocalEvento			VARCHAR(255) NOT NULL,
+	StatusEvento		BIT DEFAULT 1 NOT NULL
+)
+GO
+
+CREATE TABLE Inscricao (
+	InscricaoID			INT PRIMARY KEY IDENTITY,
+	UsuarioID			INT FOREIGN KEY REFERENCES Usuario(UsuarioID),
+	EventoID			INT FOREIGN KEY REFERENCES Evento(EventoID)
+)
+GO
+
+CREATE TRIGGER trg_ExclusaoUsuario
+ON Usuario
+INSTEAD OF DELETE
+AS
+BEGIN
+	UPDATE us SET StatusUsuario = 0
+	FROM Usuario us
+	INNER JOIN deleted d
+		ON d.UsuarioID = us.UsuarioID
+END
+GO
+
+CREATE TRIGGER trg_ExclusaoEvento
+ON Evento
+INSTEAD OF DELETE
+AS
+BEGIN
+	UPDATE p SET StatusEvento = 0
+	FROM Evento p
+	INNER JOIN deleted d
+		ON d.EventoID = p.EventoID
+END
+GO

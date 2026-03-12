@@ -1,0 +1,6 @@
+@WorkshopDev_HostAddress = http://localhost:5007
+
+GET {{WorkshopDev_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
