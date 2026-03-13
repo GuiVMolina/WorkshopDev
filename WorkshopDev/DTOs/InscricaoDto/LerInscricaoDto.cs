@@ -2,6 +2,8 @@
 {
     public class LerInscricaoDto
     {
+        public int InscricaoID { get; set; }
+
         // Usuários
         public List<int> UsuarioIds { get; set; } = new();
         public List<string> Usuarios { get; set; } = new();

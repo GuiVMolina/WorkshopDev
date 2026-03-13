@@ -1,15 +1,19 @@
 using Microsoft.AspNetCore.Authentication.JwtBearer;
+using Microsoft.EntityFrameworkCore;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Models;
-using WorkshopDev.DTOs.AutenticacaoDto;
 using System.Text;
 using WorkshopDev.Applications.Services;
+using WorkshopDev.Contexts;
+using WorkshopDev.DTOs.AutenticacaoDto;
+using WorkshopDev.Interfaces;
+using WorkshopDev.Repositories;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
-
 builder.Services.AddControllers();
+
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen(c =>
@@ -38,6 +42,22 @@ builder.Services.AddSwaggerGen(c =>
         }
     });
 });
+
+// Chama nossa conexão com o banco aqui na program
+builder.Services.AddDbContext<WorkshopDBContext>(options => options.UseSqlServer
+(builder.Configuration.GetConnectionString("Default")));
+
+// Usuário
+builder.Services.AddScoped<IUsuarioRepository, UsuarioRepository>();
+builder.Services.AddScoped<UsuarioService>();
+
+// Evento
+builder.Services.AddScoped<IEventoRepository, EventoRepository>();
+builder.Services.AddScoped<EventoService>();
+
+// Inscrição
+builder.Services.AddScoped<IInscricaoRepository, InscricaoRepository>();
+builder.Services.AddScoped<InscricaoService>();
 
 // JWT
 builder.Services.AddScoped<GeradorTokenJwt>();

@@ -2,6 +2,7 @@
 {
     public class LerEventoDto
     {
+        public int EventoID { get; set; }
         public string Nome { get; set; } = null!;
 
         public string LocalEvento { get; set; } = null!;

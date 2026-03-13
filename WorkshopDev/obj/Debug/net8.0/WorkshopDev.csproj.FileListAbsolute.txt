@@ -143,3 +143,4 @@ C:\Users\46581849820\Desktop\WorkshopDev\WorkshopDev\obj\Debug\net8.0\refint\Wor
 C:\Users\46581849820\Desktop\WorkshopDev\WorkshopDev\obj\Debug\net8.0\WorkshopDev.pdb
 C:\Users\46581849820\Desktop\WorkshopDev\WorkshopDev\obj\Debug\net8.0\WorkshopDev.genruntimeconfig.cache
 C:\Users\46581849820\Desktop\WorkshopDev\WorkshopDev\obj\Debug\net8.0\ref\WorkshopDev.dll
+C:\Users\46581849820\Desktop\WorkshopDev\WorkshopDev\obj\Debug\net8.0\WorkshopDev.sourcelink.json

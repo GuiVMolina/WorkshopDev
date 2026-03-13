@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WorkshopDev")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+91b8952cc1c2830a51d36d0ac42c00c6f2665bf7")]
 [assembly: System.Reflection.AssemblyProductAttribute("WorkshopDev")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WorkshopDev")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

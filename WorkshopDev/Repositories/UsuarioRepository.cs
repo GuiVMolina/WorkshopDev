@@ -1,9 +1,10 @@
 ﻿using WorkshopDev.Contexts;
 using WorkshopDev.Domains;
+using WorkshopDev.Interfaces;
 
 namespace WorkshopDev.Repositories
 {
-    public class UsuarioRepository
+    public class UsuarioRepository : IUsuarioRepository
     {
         private readonly WorkshopDBContext _context;
         public UsuarioRepository(WorkshopDBContext context)
