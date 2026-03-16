@@ -63,7 +63,10 @@ namespace WorkshopDev.DTOs.AutenticacaoDto
                new Claim(ClaimTypes.Name, usuario.Nome),
 
                // Email do usuário
-               new Claim(ClaimTypes.Email, usuario.Email)
+               new Claim(ClaimTypes.Email, usuario.Email),
+
+               // Login do usuário
+               new Claim(ClaimTypes.Role, usuario.TipoUsuario)
             };
 
             // Cria o token Jwt com todas as informações

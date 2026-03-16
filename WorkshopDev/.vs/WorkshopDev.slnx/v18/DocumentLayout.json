@@ -3,20 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\applications\\services\\eventoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:applications\\services\\eventoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\applications\\services\\inscricaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:applications\\services\\inscricaoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\controllers\\eventocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:controllers\\eventocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\applications\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:applications\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\applications\\autenticacao\\geradortokenjwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:applications\\autenticacao\\geradortokenjwt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\applications\\regras\\validacaousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:applications\\regras\\validacaousuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\dtos\\inscricaodto\\lerinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:dtos\\inscricaodto\\lerinscricaodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\controllers\\eventocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:controllers\\eventocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|c:\\users\\46581849820\\desktop\\workshopdev\\workshopdev\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{095F1AC9-72EB-0A0D-5ACA-1C407A87F6FA}|WorkshopDev.csproj|solutionrelative:controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,7 +38,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Bookmark",
@@ -34,54 +46,93 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EventoController.cs",
-              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Controllers\\EventoController.cs",
-              "RelativeDocumentMoniker": "Controllers\\EventoController.cs",
-              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Controllers\\EventoController.cs",
-              "RelativeToolTip": "Controllers\\EventoController.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAgwFIAAAANAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "InscricaoService.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\InscricaoService.cs",
+              "RelativeDocumentMoniker": "Applications\\Services\\InscricaoService.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\InscricaoService.cs",
+              "RelativeToolTip": "Applications\\Services\\InscricaoService.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAmwBAAAABoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T13:55:52.162Z",
+              "WhenOpened": "2026-03-16T12:50:35.395Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EventoService.cs",
-              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\EventoService.cs",
-              "RelativeDocumentMoniker": "Applications\\Services\\EventoService.cs",
-              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\EventoService.cs",
-              "RelativeToolTip": "Applications\\Services\\EventoService.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAcwDEAAAAvAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwA8AAAA3AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T13:41:41.39Z",
+              "WhenOpened": "2026-03-16T12:47:46.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "Applications\\Services\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "Applications\\Services\\UsuarioService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T12:10:27.412Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "ValidacaoUsuario.cs",
-              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Regras\\ValidacaoUsuario.cs",
-              "RelativeDocumentMoniker": "Applications\\Regras\\ValidacaoUsuario.cs",
-              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Regras\\ValidacaoUsuario.cs",
-              "RelativeToolTip": "Applications\\Regras\\ValidacaoUsuario.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAAwAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T13:37:56.711Z",
+              "WhenOpened": "2026-03-16T12:07:32.132Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "LerInscricaoDto.cs",
-              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\InscricaoDto\\LerInscricaoDto.cs",
-              "RelativeDocumentMoniker": "DTOs\\InscricaoDto\\LerInscricaoDto.cs",
-              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\DTOs\\InscricaoDto\\LerInscricaoDto.cs",
-              "RelativeToolTip": "DTOs\\InscricaoDto\\LerInscricaoDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "GeradorTokenJwt.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Autenticacao\\GeradorTokenJwt.cs",
+              "RelativeDocumentMoniker": "Applications\\Autenticacao\\GeradorTokenJwt.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Autenticacao\\GeradorTokenJwt.cs",
+              "RelativeToolTip": "Applications\\Autenticacao\\GeradorTokenJwt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-13T13:39:59.12Z",
+              "WhenOpened": "2026-03-16T12:06:22.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EventoController.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Controllers\\EventoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EventoController.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Controllers\\EventoController.cs",
+              "RelativeToolTip": "Controllers\\EventoController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAIwFIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T12:44:48.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ValidacaoUsuario.cs",
+              "DocumentMoniker": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Regras\\ValidacaoUsuario.cs",
+              "RelativeDocumentMoniker": "Applications\\Regras\\ValidacaoUsuario.cs",
+              "ToolTip": "C:\\Users\\46581849820\\Desktop\\WorkshopDev\\WorkshopDev\\Applications\\Regras\\ValidacaoUsuario.cs",
+              "RelativeToolTip": "Applications\\Regras\\ValidacaoUsuario.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAwwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T11:59:57.325Z",
               "EditorCaption": ""
             }
           ]

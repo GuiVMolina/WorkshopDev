@@ -57,11 +57,6 @@
         "Name": "eventoDto",
         "Type": "WorkshopDev.DTOs.EventoDto.CriarEventoDto",
         "IsRequired": true
-      },
-      {
-        "Name": "usuarioId",
-        "Type": "System.Int32",
-        "IsRequired": false
       }
     ],
     "ReturnTypes": [
@@ -119,11 +114,6 @@
         "Name": "eventoDto",
         "Type": "WorkshopDev.DTOs.EventoDto.AtualizarEventoDto",
         "IsRequired": true
-      },
-      {
-        "Name": "usuarioId",
-        "Type": "System.Int32",
-        "IsRequired": false
       }
     ],
     "ReturnTypes": [
@@ -150,11 +140,6 @@
         "Name": "id",
         "Type": "System.Int32",
         "IsRequired": true
-      },
-      {
-        "Name": "usuarioId",
-        "Type": "System.Int32",
-        "IsRequired": false
       }
     ],
     "ReturnTypes": []

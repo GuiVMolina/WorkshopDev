@@ -13,11 +13,13 @@ namespace WorkshopDev.Applications.Services
     {
         private readonly IEventoRepository _repository;
         private readonly IUsuarioRepository _usuarioRepository;
+        private readonly IHttpContextAccessor _httpContextAccessor;
 
-        public EventoService(IEventoRepository repository, IUsuarioRepository usuarioRepository)
+        public EventoService(IEventoRepository repository, IUsuarioRepository usuarioRepository, IHttpContextAccessor httpContextAccessor)
         {
             _repository = repository;
             _usuarioRepository = usuarioRepository;
+            _httpContextAccessor = httpContextAccessor;
         }
 
         private static LerEventoDto LerDto(Evento evento)
@@ -34,6 +36,15 @@ namespace WorkshopDev.Applications.Services
             return lerEvento;
         }
 
+        private void ValidarPermissaoAdmin()
+        {
+            // Pega o 'Role' que adicionamos no Token (ClaimTypes.Role)
+            var tipoUsuario = _httpContextAccessor.HttpContext?.User.FindFirst(System.Security.Claims.ClaimTypes.Role)?.Value;
+
+            // Usa sua classe de validação
+            ValidacaoUsuario.ValidarTipoUsuario(new LerUsuarioDto { TipoUsuario = tipoUsuario });
+        }
+
         public List<LerEventoDto> Listar()
         {
             List<Evento> eventos = _repository.Listar();
@@ -44,12 +55,10 @@ namespace WorkshopDev.Applications.Services
             return eventoDto;
         }
 
-        public LerEventoDto Adicionar(CriarEventoDto eventoDto, int usuarioId)
+        // Repare que removi o "int usuarioId" dos parâmetros
+        public LerEventoDto Adicionar(CriarEventoDto eventoDto)
         {
-            var usuario = _usuarioRepository.ObterPorId(usuarioId);
-            ValidacaoUsuario.ValidarExiste(usuario);
-            var usuarioDto = new LerUsuarioDto{TipoUsuario = usuario.TipoUsuario};
-            ValidacaoUsuario.ValidarTipoUsuario(usuarioDto);
+            ValidarPermissaoAdmin();
 
             Evento evento = new Evento
             {
@@ -60,15 +69,12 @@ namespace WorkshopDev.Applications.Services
             };
 
             _repository.Adicionar(evento);
-
             return LerDto(evento);
         }
 
-        public LerEventoDto Atualizar(int id, AtualizarEventoDto eventoDto, int usuarioId)
+        public LerEventoDto Atualizar(int id, AtualizarEventoDto eventoDto)
         {
-            var usuario = _usuarioRepository.ObterPorId(usuarioId);
-            ValidacaoUsuario.ValidarExiste(usuario);
-            ValidacaoUsuario.ValidarTipoUsuario(new LerUsuarioDto { TipoUsuario = usuario.TipoUsuario });
+            ValidarPermissaoAdmin();
 
             Evento eventoBanco = _repository.ObterPorId(id);
             if (eventoBanco == null) throw new DomainException("Evento não encontrado.");
@@ -84,11 +90,9 @@ namespace WorkshopDev.Applications.Services
             return LerDto(eventoBanco);
         }
 
-        public void Remover(int id, int usuarioId)
+        public void Remover(int id)
         {
-            var usuario = _usuarioRepository.ObterPorId(usuarioId);
-            ValidacaoUsuario.ValidarExiste(usuario);
-            ValidacaoUsuario.ValidarTipoUsuario(new LerUsuarioDto { TipoUsuario = usuario.TipoUsuario });
+            ValidarPermissaoAdmin();
 
             Evento evento = _repository.ObterPorId(id);
             if (evento == null) throw new DomainException("Evento não encontrado.");

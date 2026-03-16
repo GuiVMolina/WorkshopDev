@@ -94,16 +94,6 @@
         "tags": [
           "Evento"
         ],
-        "parameters": [
-          {
-            "name": "usuarioId",
-            "in": "query",
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          }
-        ],
         "requestBody": {
           "content": {
             "application/json": {
@@ -199,14 +189,6 @@
               "type": "integer",
               "format": "int32"
             }
-          },
-          {
-            "name": "usuarioId",
-            "in": "query",
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
           }
         ],
         "requestBody": {
@@ -260,14 +242,6 @@
             "name": "id",
             "in": "path",
             "required": true,
-            "schema": {
-              "type": "integer",
-              "format": "int32"
-            }
-          },
-          {
-            "name": "usuarioId",
-            "in": "query",
             "schema": {
               "type": "integer",
               "format": "int32"

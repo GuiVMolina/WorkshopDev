@@ -43,13 +43,13 @@ namespace WorkshopDev.Controllers
 
         [HttpPost]
         [Authorize]
-        public ActionResult<LerEventoDto> Adicionar(CriarEventoDto eventoDto, int usuarioId)
+        public ActionResult<LerEventoDto> Adicionar(CriarEventoDto eventoDto)
         {
             var userId = int.Parse(User.FindFirst(ClaimTypes.NameIdentifier)?.Value);
 
             try
             {
-                LerEventoDto eventoCriado = _service.Adicionar(eventoDto, usuarioId);
+                LerEventoDto eventoCriado = _service.Adicionar(eventoDto);
 
                 return StatusCode(201, eventoCriado);
             }
@@ -61,11 +61,11 @@ namespace WorkshopDev.Controllers
 
         [HttpPut("{id}")]
         [Authorize]
-        public ActionResult<LerEventoDto> Atualizar(int id, AtualizarEventoDto eventoDto, int usuarioId)
+        public ActionResult<LerEventoDto> Atualizar(int id, AtualizarEventoDto eventoDto)
         {
             try
             {
-                LerEventoDto eventoAtualizado = _service.Atualizar(id, eventoDto, usuarioId);
+                LerEventoDto eventoAtualizado = _service.Atualizar(id, eventoDto);
 
                 return StatusCode(200, eventoAtualizado);
             }
@@ -77,11 +77,11 @@ namespace WorkshopDev.Controllers
 
         [HttpDelete("{id}")]
         [Authorize]
-        public ActionResult Remover(int id, int usuarioId)
+        public ActionResult Remover(int id)
         {
             try
             {
-                _service.Remover(id, usuarioId);
+                _service.Remover(id);
                 return StatusCode(204);
             }
             catch (DomainException ex)

@@ -1,5 +1,7 @@
-﻿using System.Security.Cryptography;
+﻿using Microsoft.AspNetCore.Http;
+using System.Security.Cryptography;
 using System.Text;
+using WorkshopDev.Applications.Regras;
 using WorkshopDev.Domains;
 using WorkshopDev.DTOs.UsuarioDto;
 using WorkshopDev.Exceptions;
@@ -10,10 +12,12 @@ namespace WorkshopDev.Applications.Services
     public class UsuarioService
     {
         private readonly IUsuarioRepository _repository;
+        private readonly IHttpContextAccessor _httpContextAccessor;
 
-        public UsuarioService(IUsuarioRepository repository)
+        public UsuarioService(IUsuarioRepository repository, IHttpContextAccessor httpContextAccessor)
         {
             _repository = repository;
+            _httpContextAccessor = httpContextAccessor;
         }
 
         private static LerUsuarioDto LerDto(Usuario usuario)
@@ -28,6 +32,15 @@ namespace WorkshopDev.Applications.Services
             };
 
             return lerUsuario;
+        }
+
+        private void ValidarPermissaoAdmin()
+        {
+            // Pega o 'Role' que adicionamos no Token (ClaimTypes.Role)
+            var tipoUsuario = _httpContextAccessor.HttpContext?.User.FindFirst(System.Security.Claims.ClaimTypes.Role)?.Value;
+
+            // Usa sua classe de validação
+            ValidacaoUsuario.ValidarTipoUsuario(new LerUsuarioDto { TipoUsuario = tipoUsuario });
         }
 
         public List<LerUsuarioDto> Listar()
@@ -84,6 +97,8 @@ namespace WorkshopDev.Applications.Services
 
         public LerUsuarioDto Atualizar(int id, CriarUsuarioDto usuarioDto)
         {
+            ValidarPermissaoAdmin();
+
             Usuario usuarioBanco = _repository.ObterPorId(id);
 
             if (usuarioBanco == null)
@@ -112,6 +127,8 @@ namespace WorkshopDev.Applications.Services
 
         public void Remover(int id)
         {
+            ValidarPermissaoAdmin();
+
             Usuario usuario = _repository.ObterPorId(id);
 
             if (usuario == null)

@@ -18,7 +18,7 @@ namespace WorkshopDev.Applications.Regras
         // Valida se o Usuário tem permissão
         public static void ValidarTipoUsuario(LerUsuarioDto tipoUsuario)
         {
-            if (tipoUsuario.TipoUsuario == "Participante")
+            if (string.Equals(tipoUsuario.TipoUsuario, "Participante", StringComparison.OrdinalIgnoreCase))
             {
                 throw new DomainException("Usuário comum não pode realizar essa ação.");
             }
